@@ -1,0 +1,5 @@
+# Configuración privada de cada instalación
+.env
+.env.*
+!.env.example
+node_modules/
